@@ -1,0 +1,7 @@
+{
+  "language": "zh",
+  "ollama_model": "gemma4:e4b",
+  "ollama_url": "http://localhost:11434",
+  "template": "default",
+  "whisper_model": "tiny"
+}
